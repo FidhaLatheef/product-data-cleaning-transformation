@@ -31,7 +31,6 @@ This project demonstrates how Excel can be used to prepare raw product data for 
 - Microsoft Excel
 - CSV (Comma-Separated Values)
 - GitHub
-- Markdown
 
 ## Dataset Description
 
@@ -154,6 +153,6 @@ Through this project, I practised:
 ---
 
 **Project Category:** Beginner Data Analytics Project  
-**Assignment:** Entri Assignment 2 – Data Cleaning and Transformation  
+**Assignment:** Assignment 2 – Data Cleaning and Transformation  
 **Primary Tool:** Microsoft Excel  
 **Status:** Completed
